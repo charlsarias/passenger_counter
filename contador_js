@@ -1,0 +1,16 @@
+let incrementar = document.getElementById("count_id");
+let valor_cont = 0;
+let save_element = document.getElementById("element_save");
+
+function contador(){
+    valor_cont += 1;
+    incrementar.textContent = valor_cont;
+}
+
+function save(){
+let separador = incrementar.textContent + " - ";
+save_element.textContent += separador;
+valor_cont = 0;
+incrementar.textContent = valor_cont;
+
+}
